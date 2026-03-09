@@ -1,4 +1,4 @@
-import InfiniteScrollApp from "../apps/InfiniteScrollApp";
+import InfiniteScrollApp from "../apps/infinite-scroll/InfiniteScrollApp";
 
 export default function InfiniteScrollScreen() {
   return <InfiniteScrollApp />;
