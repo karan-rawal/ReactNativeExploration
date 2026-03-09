@@ -119,7 +119,7 @@ export const styles = StyleSheet.create({
     marginTop: 50,
   },
   errorText: {
-    color: "red",
+    color: "tomato",
     fontSize: 16,
   },
   emptyText: {

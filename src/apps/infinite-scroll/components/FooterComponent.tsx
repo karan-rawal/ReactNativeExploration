@@ -11,7 +11,7 @@ export const FooterComponent: React.FC<FooterProps> = memo(
     if (isError) {
       return (
         <View style={styles.footer}>
-          <Text style={{ color: "red", textAlign: "center" }}>
+          <Text style={{ color: "tomato", textAlign: "center" }}>
             An error occurred. Please try again.
           </Text>
         </View>
