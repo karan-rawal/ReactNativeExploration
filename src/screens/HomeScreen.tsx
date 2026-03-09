@@ -27,6 +27,11 @@ const menu: MenuItem[] = [
     title: "Debounce Search",
     screen: "DebounceSearchScreen",
   },
+  {
+    id: "optimistic-update",
+    title: "Optimistic Update",
+    screen: "OptimisticUpdateScreen",
+  },
 ];
 
 export const MenuListItem: React.FC<{ menu: MenuItem }> = memo(({ menu }) => {

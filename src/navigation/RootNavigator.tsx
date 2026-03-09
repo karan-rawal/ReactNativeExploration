@@ -3,6 +3,7 @@ import HomeScreen from "../screens/HomeScreen";
 import InfiniteScrollScreen from "../screens/InfiniteScrollScreen";
 import { StaticParamList } from "@react-navigation/native";
 import DebounceSearchScreen from "../screens/DebounceSearchScreen";
+import OptimisticUpdateScreen from "../screens/OptimisticUpdateScreen";
 
 export const RootNavigator = createNativeStackNavigator({
   screens: {
@@ -22,6 +23,12 @@ export const RootNavigator = createNativeStackNavigator({
       screen: DebounceSearchScreen,
       options: {
         title: "Debounce Search",
+      },
+    },
+    OptimisticUpdateScreen: {
+      screen: OptimisticUpdateScreen,
+      options: {
+        title: "Optimistic Update",
       },
     },
   },
