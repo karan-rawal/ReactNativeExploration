@@ -1,5 +1,4 @@
 import {
-  Alert,
   FlatList,
   ListRenderItem,
   StyleSheet,
@@ -52,9 +51,14 @@ export const DebounceSearchAppDemo = () => {
   const theme = useTheme();
   const [search, setSearch] = useState("");
   const debouncedSearch = useDebouncedValue(search, 500);
-  const { data } = useFetchUsersQuery({
-    search: debouncedSearch,
-  });
+  const { data } = useFetchUsersQuery(
+    {
+      search: debouncedSearch,
+    },
+    {
+      skip: !debouncedSearch,
+    },
+  );
 
   const searchInputStyle = useMemo(() => {
     return {
@@ -79,7 +83,16 @@ export const DebounceSearchAppDemo = () => {
         placeholder="Search"
         onChangeText={onSearchTextChange}
       />
-      <FlatList data={data?.users} renderItem={renderItem} />
+      <FlatList
+        data={data?.users}
+        renderItem={renderItem}
+        keyExtractor={(item) => item.id.toString()}
+        ListEmptyComponent={
+          <Text style={{ color: theme.colors.text, padding: 20 }}>
+            No results
+          </Text>
+        }
+      />
     </View>
   );
 };
