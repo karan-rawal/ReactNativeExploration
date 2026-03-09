@@ -23,8 +23,9 @@ const menu: MenuItem[] = [
     screen: "InfiniteScrollScreen",
   },
   {
-    id: "use-transition",
-    title: "Transition - useTransition()",
+    id: "debounce-search",
+    title: "Debounce Search",
+    screen: "DebounceSearchScreen",
   },
 ];
 

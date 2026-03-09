@@ -2,6 +2,7 @@ import { createNativeStackNavigator } from "@react-navigation/native-stack";
 import HomeScreen from "../screens/HomeScreen";
 import InfiniteScrollScreen from "../screens/InfiniteScrollScreen";
 import { StaticParamList } from "@react-navigation/native";
+import DebounceSearchScreen from "../screens/DebounceSearchScreen";
 
 export const RootNavigator = createNativeStackNavigator({
   screens: {
@@ -15,6 +16,12 @@ export const RootNavigator = createNativeStackNavigator({
       screen: InfiniteScrollScreen,
       options: {
         title: "Infinite Scroll",
+      },
+    },
+    DebounceSearchScreen: {
+      screen: DebounceSearchScreen,
+      options: {
+        title: "Debounce Search",
       },
     },
   },
