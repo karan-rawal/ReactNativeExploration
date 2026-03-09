@@ -16,4 +16,9 @@ export default defineConfig([
   pluginReact.configs.flat.recommended,
   pluginReact.configs.flat["jsx-runtime"],
   eslintPlugin,
+  {
+    rules: {
+      "react/prop-types": "off",
+    },
+  },
 ]);
